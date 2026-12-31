@@ -1,0 +1,82 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Snake Game</title>
+
+<style>
+body {
+    background: #111827;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+}
+
+h1 {
+    color: #22c55e;
+}
+
+.game {
+    width: 300px;
+    height: 300px;
+    background: #1f2937;
+    border: 5px solid #22c55e;
+    margin: 20px auto;
+    position: relative;
+}
+
+.snake {
+    width: 20px;
+    height: 20px;
+    background: #22c55e;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    box-shadow: 20px 0 #22c55e,
+                40px 0 #22c55e,
+                60px 0 #22c55e;
+}
+
+.food {
+    width: 15px;
+    height: 15px;
+    background: red;
+    border-radius: 50%;
+    position: absolute;
+    top: 150px;
+    left: 200px;
+}
+
+button {
+    background: #22c55e;
+    padding: 12px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🐍 SNAKE GAME</h1>
+
+<h2>Score: 0</h2>
+
+<div class="game">
+    <div class="snake"></div>
+    <div class="food"></div>
+</div>
+
+<h3>Controls</h3>
+
+<button>⬆ UP</button><br>
+<button>⬅ LEFT</button>
+<button>⬇ DOWN</button>
+<button>RIGHT ➡</button>
+
+<p>Welcome to Snake Game!</p>
+
+</body>
+</html>
